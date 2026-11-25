@@ -36,5 +36,4 @@ public:
 int main(){
     Solution s;
     string str="abcabc";
-    s.numberOfSubstrings();
 }
