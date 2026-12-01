@@ -8,15 +8,16 @@ public:
             if(s[i]<='Z'&&s[i]>='A'){
                 ans+=char(32+s[i]);
             }
+            if(s[i]>='0'&&s[i]<='9'){
+                ans+=s[i];
+            }
             if(s[i]<='z'&&s[i]>='a'){
                 ans+=s[i];
             }
         }
-        cout<<ans;
         int l=0, r=ans.size()-1;
         while(l<r){
-            cout<<l<<" "<<r<<endl;
-            if(s[l]!=s[r]) return false;
+            if(ans[l]!=ans[r]) return false;
             l++, r--;
         }
         return true;
